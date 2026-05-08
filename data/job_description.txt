@@ -1,0 +1,12 @@
+We are hiring a Data Analyst with strong skills in Python, SQL, Power BI, Excel, Pandas, NumPy, and Machine Learning.
+
+Responsibilities:
+- Analyze business data
+- Create dashboards
+- Generate reports
+- Build predictive models
+
+Requirements:
+- Minimum 2 years experience
+- Strong analytical skills
+- Experience with data visualization

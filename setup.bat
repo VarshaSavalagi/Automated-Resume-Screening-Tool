@@ -1,0 +1,13 @@
+@echo off
+
+echo Setting up project...
+
+python -m venv venv
+
+call venv\Scripts\activate
+
+pip install -r requirements.txt
+
+echo Setup Complete
+
+pause

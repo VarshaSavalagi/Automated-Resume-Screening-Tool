@@ -1,0 +1,22 @@
+John Doe
+
+Data Analyst
+
+Skills:
+Python
+SQL
+Power BI
+Excel
+Pandas
+NumPy
+Machine Learning
+
+Experience:
+3 years experience in data analytics and reporting.
+
+Education:
+B.Tech in Computer Science
+
+Projects:
+Sales Dashboard Analysis
+Customer Churn Prediction
